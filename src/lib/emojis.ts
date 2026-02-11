@@ -101,6 +101,526 @@ export const emojis: Emoji[] = [
 		name: 'T-Rex',
 		langs: { en: 'T-Rex', ru: 'Ти-Рекс', es: 'T-Rex' }
 	},
+	{
+		symbol: '🐵',
+		category: 'animals',
+		name: 'Monkey Face',
+		langs: { en: 'Monkey Face', ru: 'Обезьянья морда', es: 'Cara de mono' }
+	},
+	{
+		symbol: '🐒',
+		category: 'animals',
+		name: 'Monkey',
+		langs: { en: 'Monkey', ru: 'Обезьяна', es: 'Mono' }
+	},
+	{
+		symbol: '🦍',
+		category: 'animals',
+		name: 'Gorilla',
+		langs: { en: 'Gorilla', ru: 'Горилла', es: 'Gorila' }
+	},
+	{
+		symbol: '🦧',
+		category: 'animals',
+		name: 'Orangutan',
+		langs: { en: 'Orangutan', ru: 'Орангутан', es: 'Orangután' }
+	},
+	{
+		symbol: '🐅',
+		category: 'animals',
+		name: 'Tiger',
+		langs: { en: 'Tiger', ru: 'Тигр', es: 'Tigre' }
+	},
+	{
+		symbol: '🐆',
+		category: 'animals',
+		name: 'Leopard',
+		langs: { en: 'Leopard', ru: 'Леопард', es: 'Leopardo' }
+	},
+	{
+		symbol: '🐻',
+		category: 'animals',
+		name: 'Bear',
+		langs: { en: 'Bear', ru: 'Медведь', es: 'Oso' }
+	},
+	{
+		symbol: '🐻‍❄️',
+		category: 'animals',
+		name: 'Polar Bear',
+		langs: { en: 'Polar Bear', ru: 'Белый медведь', es: 'Oso polar' }
+	},
+	{
+		symbol: '🐕',
+		category: 'animals',
+		name: 'Dog',
+		langs: { en: 'Dog', ru: 'Собака', es: 'Perro' }
+	},
+	{
+		symbol: '🐩',
+		category: 'animals',
+		name: 'Poodle',
+		langs: { en: 'Poodle', ru: 'Пудель', es: 'Caniche' }
+	},
+	{
+		symbol: '🐕‍🦺',
+		category: 'animals',
+		name: 'Service Dog',
+		langs: { en: 'Service Dog', ru: 'Служебная собака', es: 'Perro de servicio' }
+	},
+	{
+		symbol: '🦮',
+		category: 'animals',
+		name: 'Guide Dog',
+		langs: { en: 'Guide Dog', ru: 'Поводырь', es: 'Perro guía' }
+	},
+	{
+		symbol: '🐺',
+		category: 'animals',
+		name: 'Wolf',
+		langs: { en: 'Wolf', ru: 'Волк', es: 'Lobo' }
+	},
+	{
+		symbol: '🦌',
+		category: 'animals',
+		name: 'Deer',
+		langs: { en: 'Deer', ru: 'Олень', es: 'Ciervo' }
+	},
+	{
+		symbol: '🦏',
+		category: 'animals',
+		name: 'Rhinoceros',
+		langs: { en: 'Rhinoceros', ru: 'Носорог', es: 'Rinoceronte' }
+	},
+	{
+		symbol: '🦛',
+		category: 'animals',
+		name: 'Hippopotamus',
+		langs: { en: 'Hippopotamus', ru: 'Бегемот', es: 'Hipopótamo' }
+	},
+	{
+		symbol: '🐘',
+		category: 'animals',
+		name: 'Elephant',
+		langs: { en: 'Elephant', ru: 'Слон', es: 'Elefante' }
+	},
+	{
+		symbol: '🦣',
+		category: 'animals',
+		name: 'Mammoth',
+		langs: { en: 'Mammoth', ru: 'Мамонт', es: 'Mamut' }
+	},
+	{
+		symbol: '🦒',
+		category: 'animals',
+		name: 'Giraffe',
+		langs: { en: 'Giraffe', ru: 'Жираф', es: 'Jirafa' }
+	},
+	{
+		symbol: '🦘',
+		category: 'animals',
+		name: 'Kangaroo',
+		langs: { en: 'Kangaroo', ru: 'Кенгуру', es: 'Canguro' }
+	},
+	{
+		symbol: '🦬',
+		category: 'animals',
+		name: 'Bison',
+		langs: { en: 'Bison', ru: 'Бизон', es: 'Bisonte' }
+	},
+	{
+		symbol: '🐃',
+		category: 'animals',
+		name: 'Water Buffalo',
+		langs: { en: 'Water Buffalo', ru: 'Буйвол', es: 'Búfalo de agua' }
+	},
+	{
+		symbol: '🐂',
+		category: 'animals',
+		name: 'Ox',
+		langs: { en: 'Ox', ru: 'Бык', es: 'Buey' }
+	},
+	{
+		symbol: '🐄',
+		category: 'animals',
+		name: 'Cow',
+		langs: { en: 'Cow', ru: 'Корова', es: 'Vaca' }
+	},
+	{
+		symbol: '🐎',
+		category: 'animals',
+		name: 'Horse',
+		langs: { en: 'Horse', ru: 'Лошадь', es: 'Caballo' }
+	},
+	{
+		symbol: '🐖',
+		category: 'animals',
+		name: 'Pig',
+		langs: { en: 'Pig', ru: 'Свинья', es: 'Cerdo' }
+	},
+	{
+		symbol: '🐗',
+		category: 'animals',
+		name: 'Boar',
+		langs: { en: 'Boar', ru: 'Кабан', es: 'Jabalí' }
+	},
+	{
+		symbol: '🐏',
+		category: 'animals',
+		name: 'Ram',
+		langs: { en: 'Ram', ru: 'Баран', es: 'Carnero' }
+	},
+	{
+		symbol: '🐑',
+		category: 'animals',
+		name: 'Ewe',
+		langs: { en: 'Ewe', ru: 'Овца', es: 'Oveja' }
+	},
+	{
+		symbol: '🐐',
+		category: 'animals',
+		name: 'Goat',
+		langs: { en: 'Goat', ru: 'Коза', es: 'Cabra' }
+	},
+	{
+		symbol: '🐪',
+		category: 'animals',
+		name: 'Camel',
+		langs: { en: 'Camel', ru: 'Верблюд', es: 'Camello' }
+	},
+	{
+		symbol: '🐫',
+		category: 'animals',
+		name: 'Two-Hump Camel',
+		langs: { en: 'Two-Hump Camel', ru: 'Верблюд с двумя горбами', es: 'Camello bactriano' }
+	},
+	{
+		symbol: '🐿️',
+		category: 'animals',
+		name: 'Chipmunk',
+		langs: { en: 'Chipmunk', ru: 'Бурундук', es: 'Ardilla listada' }
+	},
+	{
+		symbol: '🦔',
+		category: 'animals',
+		name: 'Hedgehog',
+		langs: { en: 'Hedgehog', ru: 'Ёж', es: 'Erizo' }
+	},
+	{
+		symbol: '🐁',
+		category: 'animals',
+		name: 'Mouse',
+		langs: { en: 'Mouse', ru: 'Мышь', es: 'Ratón' }
+	},
+	{
+		symbol: '🐀',
+		category: 'animals',
+		name: 'Rat',
+		langs: { en: 'Rat', ru: 'Крыса', es: 'Rata' }
+	},
+	{
+		symbol: '🦡',
+		category: 'animals',
+		name: 'Badger',
+		langs: { en: 'Badger', ru: 'Барсук', es: 'Tejón' }
+	},
+	{
+		symbol: '🦨',
+		category: 'animals',
+		name: 'Skunk',
+		langs: { en: 'Skunk', ru: 'Скунс', es: 'Mofeta' }
+	},
+	{
+		symbol: '🦝',
+		category: 'animals',
+		name: 'Raccoon',
+		langs: { en: 'Raccoon', ru: 'Енот', es: 'Mapache' }
+	},
+	{
+		symbol: '🦫',
+		category: 'animals',
+		name: 'Beaver',
+		langs: { en: 'Beaver', ru: 'Бобр', es: 'Castor' }
+	},
+	{
+		symbol: '🦦',
+		category: 'animals',
+		name: 'Otter',
+		langs: { en: 'Otter', ru: 'Выдра', es: 'Nutria' }
+	},
+	{
+		symbol: '🦥',
+		category: 'animals',
+		name: 'Sloth',
+		langs: { en: 'Sloth', ru: 'Ленивец', es: 'Perezoso' }
+	},
+	{
+		symbol: '🐓',
+		category: 'animals',
+		name: 'Rooster',
+		langs: { en: 'Rooster', ru: 'Петух', es: 'Gallo' }
+	},
+	{
+		symbol: '🦃',
+		category: 'animals',
+		name: 'Turkey',
+		langs: { en: 'Turkey', ru: 'Индейка', es: 'Pavo' }
+	},
+	{
+		symbol: '🦚',
+		category: 'animals',
+		name: 'Peacock',
+		langs: { en: 'Peacock', ru: 'Павлин', es: 'Pavo real' }
+	},
+	{
+		symbol: '🦜',
+		category: 'animals',
+		name: 'Parrot',
+		langs: { en: 'Parrot', ru: 'Попугай', es: 'Loro' }
+	},
+	{
+		symbol: '🦉',
+		category: 'animals',
+		name: 'Owl',
+		langs: { en: 'Owl', ru: 'Сова', es: 'Búho' }
+	},
+	{
+		symbol: '🦅',
+		category: 'animals',
+		name: 'Eagle',
+		langs: { en: 'Eagle', ru: 'Орёл', es: 'Águila' }
+	},
+	{
+		symbol: '🕊️',
+		category: 'animals',
+		name: 'Dove',
+		langs: { en: 'Dove', ru: 'Голубь', es: 'Paloma' }
+	},
+	{
+		symbol: '🐧',
+		category: 'animals',
+		name: 'Penguin',
+		langs: { en: 'Penguin', ru: 'Пингвин', es: 'Pingüino' }
+	},
+	{
+		symbol: '🐦',
+		category: 'animals',
+		name: 'Bird',
+		langs: { en: 'Bird', ru: 'Птица', es: 'Pájaro' }
+	},
+	{
+		symbol: '🐤',
+		category: 'animals',
+		name: 'Baby Chick',
+		langs: { en: 'Baby Chick', ru: 'Цыплёнок', es: 'Pollito' }
+	},
+	{
+		symbol: '🐣',
+		category: 'animals',
+		name: 'Hatching Chick',
+		langs: {
+			en: 'Hatching Chick',
+			ru: 'Вылупляющийся цыплёнок',
+			es: 'Pollito rompiendo el cascarón'
+		}
+	},
+	{
+		symbol: '🐥',
+		category: 'animals',
+		name: 'Front-Facing Baby Chick',
+		langs: { en: 'Front-Facing Baby Chick', ru: 'Цыплёнок анфас', es: 'Pollito de frente' }
+	},
+	{
+		symbol: '🦆',
+		category: 'animals',
+		name: 'Duck',
+		langs: { en: 'Duck', ru: 'Утка', es: 'Pato' }
+	},
+	{
+		symbol: '🦢',
+		category: 'animals',
+		name: 'Swan',
+		langs: { en: 'Swan', ru: 'Лебедь', es: 'Cisne' }
+	},
+	{
+		symbol: '🦩',
+		category: 'animals',
+		name: 'Flamingo',
+		langs: { en: 'Flamingo', ru: 'Фламинго', es: 'Flamenco' }
+	},
+	{
+		symbol: '🦤',
+		category: 'animals',
+		name: 'Dodo',
+		langs: { en: 'Dodo', ru: 'Додо', es: 'Dodo' }
+	},
+	{
+		symbol: '🦭',
+		category: 'animals',
+		name: 'Seal',
+		langs: { en: 'Seal', ru: 'Тюлень', es: 'Foca' }
+	},
+	{
+		symbol: '🐋',
+		category: 'animals',
+		name: 'Whale',
+		langs: { en: 'Whale', ru: 'Кит', es: 'Ballena' }
+	},
+	{
+		symbol: '🐳',
+		category: 'animals',
+		name: 'Spouting Whale',
+		langs: { en: 'Spouting Whale', ru: 'Кит с фонтаном', es: 'Ballena con chorro' }
+	},
+	{
+		symbol: '🐬',
+		category: 'animals',
+		name: 'Dolphin',
+		langs: { en: 'Dolphin', ru: 'Дельфин', es: 'Delfín' }
+	},
+	{
+		symbol: '🦈',
+		category: 'animals',
+		name: 'Shark',
+		langs: { en: 'Shark', ru: 'Акула', es: 'Tiburón' }
+	},
+	{
+		symbol: '🐟',
+		category: 'animals',
+		name: 'Fish',
+		langs: { en: 'Fish', ru: 'Рыба', es: 'Pez' }
+	},
+	{
+		symbol: '🐠',
+		category: 'animals',
+		name: 'Tropical Fish',
+		langs: { en: 'Tropical Fish', ru: 'Тропическая рыба', es: 'Pez tropical' }
+	},
+	{
+		symbol: '🐡',
+		category: 'animals',
+		name: 'Blowfish',
+		langs: { en: 'Blowfish', ru: 'Иглобрюх', es: 'Pez globo' }
+	},
+	{
+		symbol: '🦑',
+		category: 'animals',
+		name: 'Squid',
+		langs: { en: 'Squid', ru: 'Кальмар', es: 'Calamar' }
+	},
+	{
+		symbol: '🦐',
+		category: 'animals',
+		name: 'Shrimp',
+		langs: { en: 'Shrimp', ru: 'Креветка', es: 'Camarón' }
+	},
+	{
+		symbol: '🦞',
+		category: 'animals',
+		name: 'Lobster',
+		langs: { en: 'Lobster', ru: 'Омар', es: 'Langosta' }
+	},
+	{
+		symbol: '🦀',
+		category: 'animals',
+		name: 'Crab',
+		langs: { en: 'Crab', ru: 'Краб', es: 'Cangrejo' }
+	},
+	{
+		symbol: '🦪',
+		category: 'animals',
+		name: 'Oyster',
+		langs: { en: 'Oyster', ru: 'Устрица', es: 'Ostra' }
+	},
+	{
+		symbol: '🐚',
+		category: 'animals',
+		name: 'Spiral Shell',
+		langs: { en: 'Spiral Shell', ru: 'Спиральная ракушка', es: 'Caracola' }
+	},
+	{
+		symbol: '🐌',
+		category: 'animals',
+		name: 'Snail',
+		langs: { en: 'Snail', ru: 'Улитка', es: 'Caracol' }
+	},
+	{
+		symbol: '🐊',
+		category: 'animals',
+		name: 'Crocodile',
+		langs: { en: 'Crocodile', ru: 'Крокодил', es: 'Cocodrilo' }
+	},
+	{
+		symbol: '🐢',
+		category: 'animals',
+		name: 'Turtle',
+		langs: { en: 'Turtle', ru: 'Черепаха', es: 'Tortuga' }
+	},
+	{
+		symbol: '🐍',
+		category: 'animals',
+		name: 'Snake',
+		langs: { en: 'Snake', ru: 'Змея', es: 'Serpiente' }
+	},
+	{
+		symbol: '🦗',
+		category: 'animals',
+		name: 'Cricket',
+		langs: { en: 'Cricket', ru: 'Сверчок', es: 'Grillo' }
+	},
+	{
+		symbol: '🕷️',
+		category: 'animals',
+		name: 'Spider',
+		langs: { en: 'Spider', ru: 'Паук', es: 'Araña' }
+	},
+	{
+		symbol: '🕸️',
+		category: 'animals',
+		name: 'Spider Web',
+		langs: { en: 'Spider Web', ru: 'Паутина', es: 'Telaraña' }
+	},
+	{
+		symbol: '🦂',
+		category: 'animals',
+		name: 'Scorpion',
+		langs: { en: 'Scorpion', ru: 'Скорпион', es: 'Escorpión' }
+	},
+	{
+		symbol: '🦟',
+		category: 'animals',
+		name: 'Mosquito',
+		langs: { en: 'Mosquito', ru: 'Комар', es: 'Mosquito' }
+	},
+	{
+		symbol: '🦠',
+		category: 'animals',
+		name: 'Microbe',
+		langs: { en: 'Microbe', ru: 'Микроб', es: 'Microbio' }
+	},
+	{
+		symbol: '🐛',
+		category: 'animals',
+		name: 'Bug',
+		langs: { en: 'Bug', ru: 'Жук', es: 'Bicho' }
+	},
+	{
+		symbol: '🐜',
+		category: 'animals',
+		name: 'Ant',
+		langs: { en: 'Ant', ru: 'Муравей', es: 'Hormiga' }
+	},
+	{
+		symbol: '🐝',
+		category: 'animals',
+		name: 'Honeybee',
+		langs: { en: 'Honeybee', ru: 'Пчела', es: 'Abeja' }
+	},
+	{
+		symbol: '🪲',
+		category: 'animals',
+		name: 'Beetle',
+		langs: { en: 'Beetle', ru: 'Жук', es: 'Escarabajo' }
+	},
 
 	// Food
 	{
